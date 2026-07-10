@@ -1,0 +1,4230 @@
+{
+  "rank": "B",
+  "target_rank_api_value": "rank_s",
+  "count": 103,
+  "cards": [
+    {
+      "id": "203410",
+      "rank": "rank_s",
+      "score": 95,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 35,
+      "count_wishes": 251,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_18552f81861f42a4.webm",
+        "high": "/media/card-item/cover_c41eee4ad1994d98.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 108528,
+        "main_name": "Синий архив",
+        "secondary_name": "Blue Archive",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "blue-archive",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 17614,
+        "name": "Рио Цукацуки",
+        "alt_name": "",
+        "sex": "Женский",
+        "classification": "Аналитик / Поддержка",
+        "affiliation": "Академия Кивотос, школа «Синий архив»"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/203410/"
+    },
+    {
+      "id": "202916",
+      "rank": "rank_s",
+      "score": 133,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 44,
+      "count_wishes": 304,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_44d8996ddac14911.webm",
+        "high": "/media/card-item/cover_847499254f054368.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 153494,
+        "main_name": "Zenless Zone Zero",
+        "secondary_name": "Zenless Zone Zero",
+        "type": "Маньхуа",
+        "status": "Заморожен",
+        "translate_status": "Заморожен",
+        "dir": "zenless-zone-zero",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 27423,
+        "name": "Хосими Мияби",
+        "alt_name": "Hoshimi Miyabi",
+        "sex": "Женский",
+        "classification": "Охотница каверн",
+        "affiliation": "Секция 6"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/202916/"
+    },
+    {
+      "id": "202915",
+      "rank": "rank_s",
+      "score": 54,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 42,
+      "count_wishes": 123,
+      "count_ready_to_exchange": 6,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_ce7c5d8dd7384055.webm",
+        "high": "/media/card-item/cover_506b3f7e2d754b5d.webm"
+      },
+      "author": {
+        "id": 3617459,
+        "username": "MarkMorrison",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 108528,
+        "main_name": "Синий архив",
+        "secondary_name": "Blue Archive",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "blue-archive",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 12289,
+        "name": "Ару Рикухачима",
+        "alt_name": "Rikuhachima Aru",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/202915/"
+    },
+    {
+      "id": "202365",
+      "rank": "rank_s",
+      "score": 48,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 48,
+      "count_wishes": 111,
+      "count_ready_to_exchange": 8,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_4f2042d1ca9b4b30.webm",
+        "high": "/media/card-item/cover_fcfe8126983a4560.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 108528,
+        "main_name": "Синий архив",
+        "secondary_name": "Blue Archive",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "blue-archive",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 12066,
+        "name": "Нономи Изаёй",
+        "alt_name": "Izayoi Nonomi",
+        "sex": "Женский",
+        "classification": "Диллер/Back",
+        "affiliation": "Старшая школа Абидос"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/202365/"
+    },
+    {
+      "id": "202360",
+      "rank": "rank_s",
+      "score": 28,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 40,
+      "count_wishes": 48,
+      "count_ready_to_exchange": 6,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_00499aacd0884892.webm",
+        "high": "/media/card-item/cover_c7bf6b49c9274902.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 3062,
+        "main_name": "Devil May Cry 5 – Видения Ви –",
+        "secondary_name": "Devil May Cry 5 – Visions of V –",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "devil-may-cry-5--visions-of-v-",
+        "issue_year": 2019
+      },
+      "character": {
+        "id": 20181,
+        "name": "Данте",
+        "alt_name": "Тони Редгрейв",
+        "sex": "Мужской",
+        "classification": "Охотник на демонов",
+        "affiliation": "Агентство \"Devil May Cry\""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/202360/"
+    },
+    {
+      "id": "201822",
+      "rank": "rank_s",
+      "score": 33,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 0,
+      "count_wishes": 58,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_fcd108d82a434dec.webm",
+        "high": "/media/card-item/cover_533bfd6de74d49b6.webm"
+      },
+      "author": {
+        "id": 3692020,
+        "username": "soмething",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 153701,
+        "main_name": "Love and Deepspace",
+        "secondary_name": "Love and Deepspace",
+        "type": "Маньхуа",
+        "status": "Заморожен",
+        "translate_status": "Заморожен",
+        "dir": "love-and-deepspace",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 28535,
+        "name": "Сайлус",
+        "alt_name": "Sylus",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/201822/"
+    },
+    {
+      "id": "201401",
+      "rank": "rank_s",
+      "score": 20,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1,
+      "count_wishes": 41,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_e20fe26d2ea04bc6.webm",
+        "high": "/media/card-item/cover_041045f45ccb44ec.webm"
+      },
+      "author": {
+        "id": 3617459,
+        "username": "MarkMorrison",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 385,
+        "main_name": "Дневник будущего",
+        "secondary_name": "Future Diary",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "future_diary",
+        "issue_year": 2006
+      },
+      "character": {
+        "id": 12995,
+        "name": "Юно Гасай",
+        "alt_name": "Gasai Yuno",
+        "sex": "Женский",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/201401/"
+    },
+    {
+      "id": "201331",
+      "rank": "rank_s",
+      "score": 28,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 16,
+      "count_wishes": 70,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_5185bccb532343ca.webm",
+        "high": "/media/card-item/cover_1a83825688c44586.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 49777,
+        "main_name": "Возвращение безумного демона",
+        "secondary_name": "The Return of the Crazy Demon",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "light-horse-regression",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 1435,
+        "name": "И Заха",
+        "alt_name": "Lee Jaha",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/201331/"
+    },
+    {
+      "id": "201241",
+      "rank": "rank_s",
+      "score": 48,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 15,
+      "count_wishes": 92,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_7ca18f95ef794ee1.webm",
+        "high": "/media/card-item/cover_4e728654534848fb.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 19505,
+        "main_name": "Возрождение Хуашань",
+        "secondary_name": "Huashan reborn",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "return-volcano",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 25733,
+        "name": "Чан Ильсо",
+        "alt_name": "Владыка клана Десяти Тысяч Людей, Лидер Альянса Зла.",
+        "sex": "Мужской",
+        "classification": "",
+        "affiliation": "Клан Десяти Тысяч Людей, Альянса Зла."
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/201241/"
+    },
+    {
+      "id": "201240",
+      "rank": "rank_s",
+      "score": 15,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 7,
+      "count_wishes": 47,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_7aa68b7467864b61.webm",
+        "high": "/media/card-item/cover_5a6bf64a368d4615.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 121237,
+        "main_name": "Доминирование",
+        "secondary_name": "Absolute reign",
+        "type": "Манхва",
+        "status": "Лицензировано",
+        "translate_status": "Продолжается",
+        "dir": "absolute-reign",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 15569,
+        "name": "Чок Ли Гён",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/201240/"
+    },
+    {
+      "id": "200941",
+      "rank": "rank_s",
+      "score": 52,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 281,
+      "count_wishes": 106,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_5c6ac8f493194036.webm",
+        "high": "/media/card-item/cover_14a59b3837e14b0d.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 19505,
+        "main_name": "Возрождение Хуашань",
+        "secondary_name": "Huashan reborn",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "return-volcano",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 236,
+        "name": "Чхон Мён",
+        "alt_name": "Chung  Myung",
+        "sex": "М",
+        "classification": "Ученик секты",
+        "affiliation": "Хуашань"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/200941/"
+    },
+    {
+      "id": "198170",
+      "rank": "rank_s",
+      "score": 92,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1,
+      "count_wishes": 184,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_25416462643f4713.webm",
+        "high": "/media/card-item/cover_937c55ec50e94f0c.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 14957,
+        "main_name": "Фрирен, провожающая в последний путь",
+        "secondary_name": "Frieren at the Funeral",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "frieren-at-the-funeral",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 1580,
+        "name": "Фрирен",
+        "alt_name": "フリーレン",
+        "sex": "Женский",
+        "classification": "Маг",
+        "affiliation": "Эльф"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/198170/"
+    },
+    {
+      "id": "196090",
+      "rank": "rank_s",
+      "score": 60,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 64,
+      "count_wishes": 137,
+      "count_ready_to_exchange": 8,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_3475457fa521495e.webm",
+        "high": "/media/card-item/cover_99a78b0d21e54b36.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 156194,
+        "main_name": "Судьба",
+        "secondary_name": "Fаte",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "fte",
+        "issue_year": 2005
+      },
+      "character": {
+        "id": 11294,
+        "name": "Сакура Мато",
+        "alt_name": "Matou Sakura / Matō Sakura",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/196090/"
+    },
+    {
+      "id": "195919",
+      "rank": "rank_s",
+      "score": 46,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 76,
+      "count_wishes": 84,
+      "count_ready_to_exchange": 13,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_c435f1a80c2c457f.webm",
+        "high": "/media/card-item/cover_b18787ee4c9b4bd0.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 156194,
+        "main_name": "Судьба",
+        "secondary_name": "Fаte",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "fte",
+        "issue_year": 2005
+      },
+      "character": {
+        "id": 29944,
+        "name": "Саломея",
+        "alt_name": "Salome",
+        "sex": "Женский",
+        "classification": "Берсерк",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/195919/"
+    },
+    {
+      "id": "195678",
+      "rank": "rank_s",
+      "score": 72,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 86,
+      "count_wishes": 119,
+      "count_ready_to_exchange": 9,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_85ef673ddd714b38.webm",
+        "high": "/media/card-item/cover_f9fc887b13e2466d.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 156194,
+        "main_name": "Судьба",
+        "secondary_name": "Fаte",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "fte",
+        "issue_year": 2005
+      },
+      "character": {
+        "id": 14362,
+        "name": "Мерлин",
+        "alt_name": "Маг Цветов/Маги☆Мари/Создатель героев/Запертый в башнеЦветочный чародей/",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/195678/"
+    },
+    {
+      "id": "195677",
+      "rank": "rank_s",
+      "score": 53,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 53,
+      "count_wishes": 93,
+      "count_ready_to_exchange": 8,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_232421c4f15a4b98.webm",
+        "high": "/media/card-item/cover_5bb1860e4bfc49f2.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 156194,
+        "main_name": "Судьба",
+        "secondary_name": "Fаte",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "fte",
+        "issue_year": 2005
+      },
+      "character": {
+        "id": 14526,
+        "name": "Ричард I",
+        "alt_name": "Блуждающий король/Ричард Львиное сердце/Истинный Сэйбер",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/195677/"
+    },
+    {
+      "id": "195017",
+      "rank": "rank_s",
+      "score": 89,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 205,
+      "count_wishes": 167,
+      "count_ready_to_exchange": 15,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_92227f29f13b4f4a.webm",
+        "high": "/media/card-item/cover_9bab22dbb2104f4a.webm"
+      },
+      "author": {
+        "id": 3617459,
+        "username": "MarkMorrison",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 4032,
+        "main_name": "Эта фарфоровая кукла влюбилась",
+        "secondary_name": "That Bisque Doll Who Fell In Love",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "the-dressup-doll-that-fell-in-love",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 674,
+        "name": "Марин Китагава",
+        "alt_name": "Kitagawa Marin/喜多川 海夢",
+        "sex": "Женский",
+        "classification": "Японка, модель, косплеер",
+        "affiliation": "Человек"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/195017/"
+    },
+    {
+      "id": "194091",
+      "rank": "rank_s",
+      "score": 109,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 31,
+      "count_wishes": 240,
+      "count_ready_to_exchange": 3,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_479cb411ef874f1b.webm",
+        "high": "/media/card-item/cover_15970fdb71814509.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 2060,
+        "main_name": "Поднятие уровня в одиночку",
+        "secondary_name": "Solo Leveling",
+        "type": "Манхва",
+        "status": "Закончен",
+        "translate_status": "Не переводится (лицензировано)",
+        "dir": "solo-leveling_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 385,
+        "name": "Игрис",
+        "alt_name": "Кроваво-красный полководец Игрис",
+        "sex": "Мужской",
+        "classification": "Тень",
+        "affiliation": "Первая Тень Сон Джин Ву"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/194091/"
+    },
+    {
+      "id": "191739",
+      "rank": "rank_s",
+      "score": 64,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1,
+      "count_wishes": 136,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_832188e0162a457d.webm",
+        "high": "/media/card-item/cover_a93a3bda290142b8.webm"
+      },
+      "author": {
+        "id": 3617459,
+        "username": "MarkMorrison",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 398,
+        "main_name": "Новый век: Евангелион",
+        "secondary_name": "Neon Genesis Evangelion",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "neon_genesis_evangelion",
+        "issue_year": 1994
+      },
+      "character": {
+        "id": 8952,
+        "name": "Аска Лэнгли Сорью",
+        "alt_name": "Asuka Langley Souryuu惣流・アスカ・ラングレー流・アスカ・ラングレ",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/191739/"
+    },
+    {
+      "id": "191465",
+      "rank": "rank_s",
+      "score": 183,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 56,
+      "count_wishes": 367,
+      "count_ready_to_exchange": 4,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_1e1a0e6101bc40ea.webm",
+        "high": "/media/card-item/cover_ebef01536d814d7d.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 155472,
+        "main_name": "Arknights: Endfield",
+        "secondary_name": "Arknights: Endfield",
+        "type": "Западный комикс",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "arknights-endfield",
+        "issue_year": 2025
+      },
+      "character": {
+        "id": 33593,
+        "name": "Флюорит",
+        "alt_name": "Fluorite",
+        "sex": "женский",
+        "classification": "",
+        "affiliation": "Компания Endfield"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/191465/"
+    },
+    {
+      "id": "191437",
+      "rank": "rank_s",
+      "score": 169,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 43,
+      "count_wishes": 387,
+      "count_ready_to_exchange": 7,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_1ac4271aaff44acb.webm",
+        "high": "/media/card-item/cover_7819408a9eb8462d.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 2060,
+        "main_name": "Поднятие уровня в одиночку",
+        "secondary_name": "Solo Leveling",
+        "type": "Манхва",
+        "status": "Закончен",
+        "translate_status": "Не переводится (лицензировано)",
+        "dir": "solo-leveling_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 385,
+        "name": "Игрис",
+        "alt_name": "Кроваво-красный полководец Игрис",
+        "sex": "Мужской",
+        "classification": "Тень",
+        "affiliation": "Первая Тень Сон Джин Ву"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/191437/"
+    },
+    {
+      "id": "190299",
+      "rank": "rank_s",
+      "score": 395,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 72,
+      "count_wishes": 741,
+      "count_ready_to_exchange": 4,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_0cec92af681c4dac.webm",
+        "high": "/media/card-item/cover_ff018ed5160243dc.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 156194,
+        "main_name": "Судьба",
+        "secondary_name": "Fаte",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "fte",
+        "issue_year": 2005
+      },
+      "character": {
+        "id": 26328,
+        "name": "Артурия Альтер Лансер",
+        "alt_name": "Артурия Пендрагон / Артурия Альтер / Король Штормов",
+        "sex": "Женский",
+        "classification": "Лансер /Король Британии",
+        "affiliation": "Героическая Душа/Человек"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/190299/"
+    },
+    {
+      "id": "187971",
+      "rank": "rank_s",
+      "score": 96,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 14,
+      "count_wishes": 202,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_fb23fd6c7fc1440e.webm",
+        "high": "/media/card-item/cover_1ebf499f5fdb4df2.webm"
+      },
+      "author": {
+        "id": 3617459,
+        "username": "MarkMorrison",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 106211,
+        "main_name": "Honkai Star Rail: Ёнкома",
+        "secondary_name": "Honkai Star Rail: Enkoma",
+        "type": "Маньхуа",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "honkai-star-rail-enkoma-4koma",
+        "issue_year": 2023
+      },
+      "character": {
+        "id": 16079,
+        "name": "Март 7",
+        "alt_name": "Темень",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/187971/"
+    },
+    {
+      "id": "187176",
+      "rank": "rank_s",
+      "score": 118,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 82,
+      "count_wishes": 216,
+      "count_ready_to_exchange": 11,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_5c0121df1b814736.webm",
+        "high": "/media/card-item/cover_c670aa2107e948a6.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 98223,
+        "main_name": "Добро пожаловать в класс превосходства  Второй год",
+        "secondary_name": "Classroom of the Elite - 2nd Year",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "classroom-of-the-elite--2nd-year",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 2877,
+        "name": "Киётака Аянокоджи",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/187176/"
+    },
+    {
+      "id": "187175",
+      "rank": "rank_s",
+      "score": 77,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 64,
+      "count_wishes": 119,
+      "count_ready_to_exchange": 10,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_c37bbd005eb245a1.webm",
+        "high": "/media/card-item/cover_a7c6a99ec9d64654.webm"
+      },
+      "author": {
+        "id": 210631,
+        "username": "VivianBanshee",
+        "is_premium": true,
+        "tagline": "Сыщик по архивам"
+      },
+      "title": {
+        "id": 242,
+        "main_name": "Re:Zero. Жизнь с нуля в альтернативном мире — Глава третья. Правда «отката»",
+        "secondary_name": "Re: Zero kara Hajimeru Isekai Seikatsu: Daisanshou Truth of Zero",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "re_zero_kara_hajimeru_isekai_seikatsu_daisanshou_truth_of_zero",
+        "issue_year": 2014
+      },
+      "character": {
+        "id": 17449,
+        "name": "Эмилия",
+        "alt_name": "Emilia",
+        "sex": "Женский",
+        "classification": "Ведьма Льда",
+        "affiliation": "Королевство Лугника"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/187175/"
+    },
+    {
+      "id": "186496",
+      "rank": "rank_s",
+      "score": 107,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 86,
+      "count_wishes": 217,
+      "count_ready_to_exchange": 4,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_90a3474ca02b4755.webm",
+        "high": "/media/card-item/cover_8764851323f344d4.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 938,
+        "main_name": "Начало после конца",
+        "secondary_name": "The Beginning After the End",
+        "type": "Западный комикс",
+        "status": "Лицензировано",
+        "translate_status": "Заморожен",
+        "dir": "the_beginning_after_the_end",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 10172,
+        "name": "Тессия Эралит",
+        "alt_name": "",
+        "sex": "Ж",
+        "classification": "Маг",
+        "affiliation": "Эльф"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/186496/"
+    },
+    {
+      "id": "186495",
+      "rank": "rank_s",
+      "score": 71,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 69,
+      "count_wishes": 132,
+      "count_ready_to_exchange": 7,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_17042ba172e44eaf.webm",
+        "high": "/media/card-item/cover_6490326e9f144805.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 220,
+        "main_name": "Доктор Стоун",
+        "secondary_name": "Dr. Stone",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "<29.04.2026>dr_stone_",
+        "issue_year": 2017
+      },
+      "character": {
+        "id": 1351,
+        "name": "Кохаку",
+        "alt_name": "Kohaku",
+        "sex": "Женский",
+        "classification": "Царство науки",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/186495/"
+    },
+    {
+      "id": "186494",
+      "rank": "rank_s",
+      "score": 236,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 87,
+      "count_wishes": 386,
+      "count_ready_to_exchange": 5,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_0dcdf662cbdc4a65.webm",
+        "high": "/media/card-item/cover_d2c0828fdb894b1e.webm"
+      },
+      "author": {
+        "id": 412819,
+        "username": "Fargus666",
+        "is_premium": true,
+        "tagline": "Миллионер"
+      },
+      "title": {
+        "id": 179,
+        "main_name": "О моём перерождении в слизь",
+        "secondary_name": "Regarding Reincarnated to Slime",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "regarding_reincarnated_to_slime_",
+        "issue_year": 2015
+      },
+      "character": {
+        "id": 447,
+        "name": "Римуру Темпест",
+        "alt_name": "Rimuru",
+        "sex": "Бесполый",
+        "classification": "Князь тьмы",
+        "affiliation": "Федерация Джури-Темпест"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/186494/"
+    },
+    {
+      "id": "183944",
+      "rank": "rank_s",
+      "score": 306,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 91,
+      "count_wishes": 557,
+      "count_ready_to_exchange": 5,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_013075a18356430c.webm",
+        "high": "/media/card-item/cover_7355f87492574621.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 327,
+        "main_name": "Повелитель",
+        "secondary_name": "Overlord",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "overlord_",
+        "issue_year": 2014
+      },
+      "character": {
+        "id": 2238,
+        "name": "Альбедо",
+        "alt_name": "",
+        "sex": "Женский",
+        "classification": "Гетероморф,Демон,Суккуб",
+        "affiliation": "Глава Стражей Великой Подземной Гробницы Назарикナザリック地下大墳墓守護者統括, Премьер-Министр Колдовского Королевства"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/183944/"
+    },
+    {
+      "id": "183918",
+      "rank": "rank_s",
+      "score": 90,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 78,
+      "count_wishes": 121,
+      "count_ready_to_exchange": 9,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_6fb25488934a408e.webm",
+        "high": "/media/card-item/cover_1be2894da1ec4e88.webm"
+      },
+      "author": {
+        "id": 78021,
+        "username": "BILL-02",
+        "is_premium": false,
+        "tagline": "Отмеченный Админом"
+      },
+      "title": {
+        "id": 114044,
+        "main_name": "Призрачный клинок",
+        "secondary_name": "GhostBlade (Призрачный клинок)",
+        "type": "Маньхуа",
+        "status": "Заморожен",
+        "translate_status": "Заморожен",
+        "dir": "ghostblade--",
+        "issue_year": 2014
+      },
+      "character": {
+        "id": 16991,
+        "name": "Эолиан",
+        "alt_name": "Принцесса Эолиан / Princess Aeolian / 风玲",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/183918/"
+    },
+    {
+      "id": "182963",
+      "rank": "rank_s",
+      "score": 85,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 87,
+      "count_wishes": 120,
+      "count_ready_to_exchange": 15,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_faaf9ec1e6514e33.webm",
+        "high": "/media/card-item/cover_a3d7e6afa6d54ee1.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 122158,
+        "main_name": "Теневой раб",
+        "secondary_name": "Shadow Slave (Novel)",
+        "type": "Запад",
+        "status": "Продолжается",
+        "translate_status": "Не указано",
+        "dir": "shadow-slave",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 30351,
+        "name": "Нефис",
+        "alt_name": "Nephis",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/182963/"
+    },
+    {
+      "id": "182896",
+      "rank": "rank_s",
+      "score": 97,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 99,
+      "count_wishes": 98,
+      "count_ready_to_exchange": 16,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_5705931a29b54c66.webm",
+        "high": "/media/card-item/cover_0373c9b323644b54.webm"
+      },
+      "author": {
+        "id": 1752884,
+        "username": "Noctis.",
+        "is_premium": true,
+        "tagline": null
+      },
+      "title": {
+        "id": 12172,
+        "main_name": "Порождение крови - Леди Мария и старые охотники",
+        "secondary_name": "Bloodborne - Lady Maria and the Old Hunters",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "bloodborne--lady-maria-and-the-old-hunters",
+        "issue_year": 2016
+      },
+      "character": {
+        "id": 17210,
+        "name": "Кукла",
+        "alt_name": "The Doll",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/182896/"
+    },
+    {
+      "id": "181983",
+      "rank": "rank_s",
+      "score": 71,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 91,
+      "count_wishes": 76,
+      "count_ready_to_exchange": 23,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_dc12f5885e954854.webm",
+        "high": "/media/card-item/cover_e0c2b3f3f9a84e13.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 45754,
+        "main_name": "Дандадан",
+        "secondary_name": "Dandadan",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>dandadan_",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 15698,
+        "name": "Кэн Такакура",
+        "alt_name": "Ken Takakura/高倉 健/Okarun",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/181983/"
+    },
+    {
+      "id": "174099",
+      "rank": "rank_s",
+      "score": 192,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 66,
+      "count_wishes": 247,
+      "count_ready_to_exchange": 3,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_919b1be1fbe64491.webm",
+        "high": "/media/card-item/cover_60226fcea8684cab.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 9053,
+        "main_name": "Повелитель Тайн (Фанработа)",
+        "secondary_name": "Lord of the Mysteries",
+        "type": "Маньхуа",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "lord-of-the-mysteries",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 913,
+        "name": "Клейн Моретти",
+        "alt_name": "Шут/Мерлин Гермес/Герман Воробей/Шерлок Мориарти/Чжоу Минруй/Мир/Дуэйн Дантес",
+        "sex": "Мужской",
+        "classification": "Мифическая сущность, Человек (бывший)",
+        "affiliation": "Клуб таро, Церковь Шута, Церковь Богини Вечной Ночи (ранее)"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/174099/"
+    },
+    {
+      "id": "174072",
+      "rank": "rank_s",
+      "score": 128,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 79,
+      "count_wishes": 174,
+      "count_ready_to_exchange": 4,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_974d902861a84b1f.webm",
+        "high": "/media/card-item/cover_9f5bdfb90a5f43d4.webm"
+      },
+      "author": {
+        "id": 412819,
+        "username": "Fargus666",
+        "is_premium": true,
+        "tagline": "Миллионер"
+      },
+      "title": {
+        "id": 11195,
+        "main_name": "Старшая школа DxD",
+        "secondary_name": "High School DxD",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "high-school-dxd",
+        "issue_year": 2010
+      },
+      "character": {
+        "id": 12989,
+        "name": "Акэно Химэдзима",
+        "alt_name": "Акено Химеджима",
+        "sex": "Женский",
+        "classification": "Бывший гибрид человека/падшего ангела, перерождённый демон высокого класс",
+        "affiliation": "член команд DxD и Гремори, \"Ферзь\" Риас Гремори"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/174072/"
+    },
+    {
+      "id": "174071",
+      "rank": "rank_s",
+      "score": 162,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 57,
+      "count_wishes": 236,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_311a0d47e4734c5a.webm",
+        "high": "/media/card-item/cover_3ec0ebebe4874746.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 8154,
+        "main_name": "Azur Lane: Start Building!",
+        "secondary_name": "Azur Lane: Start Building!",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "azur-lane-start-building",
+        "issue_year": 2019
+      },
+      "character": {
+        "id": 23793,
+        "name": "Тайхоу",
+        "alt_name": "Taihou",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/174071/"
+    },
+    {
+      "id": "174070",
+      "rank": "rank_s",
+      "score": 139,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 71,
+      "count_wishes": 134,
+      "count_ready_to_exchange": 7,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_7af11cce3043462b.webm",
+        "high": "/media/card-item/cover_a53bd301c09745ce.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 154864,
+        "main_name": "Path to nowhere",
+        "secondary_name": "Path to nowhere",
+        "type": "Западный комикс",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "path-to-nowhere",
+        "issue_year": 2022
+      },
+      "character": {
+        "id": 32298,
+        "name": "Энфер",
+        "alt_name": "Enfer",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/174070/"
+    },
+    {
+      "id": "174069",
+      "rank": "rank_s",
+      "score": 109,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 87,
+      "count_wishes": 147,
+      "count_ready_to_exchange": 12,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_d9ac2f19cc56479f.webm",
+        "high": "/media/card-item/cover_09754719bdbe446c.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 155472,
+        "main_name": "Arknights: Endfield",
+        "secondary_name": "Arknights: Endfield",
+        "type": "Западный комикс",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "arknights-endfield",
+        "issue_year": 2025
+      },
+      "character": {
+        "id": 33595,
+        "name": "Ивонна",
+        "alt_name": "Yvonne",
+        "sex": "женский",
+        "classification": "",
+        "affiliation": "Компания Endfield"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/174069/"
+    },
+    {
+      "id": "174068",
+      "rank": "rank_s",
+      "score": 134,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 88,
+      "count_wishes": 204,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_d7fc42cd18c44f51.webm",
+        "high": "/media/card-item/cover_5f0501f21bfd4463.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 97305,
+        "main_name": "GODDESS OF VICTORY: NIKKE Официальный комикс",
+        "secondary_name": "GODDESS OF VICTORY: NIKKE Official Four-Panel Comics",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "goddess-of-victory-nikke-official-fourpanel-comics",
+        "issue_year": 2022
+      },
+      "character": {
+        "id": 22744,
+        "name": "Ди",
+        "alt_name": "D, D: Killer Wife",
+        "sex": "Женский",
+        "classification": "",
+        "affiliation": "Элизион, отряд \"Опасная осада\""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/174068/"
+    },
+    {
+      "id": "169815",
+      "rank": "rank_s",
+      "score": 127,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 31,
+      "count_wishes": 156,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_eb26530e0dc74cad.webm",
+        "high": "/media/card-item/cover_4fce4b29803c4e71.webm"
+      },
+      "author": {
+        "id": 562675,
+        "username": "Lisha55555",
+        "is_premium": false,
+        "tagline": "Покоривший небеса"
+      },
+      "title": {
+        "id": 113989,
+        "main_name": "Геншинский удар",
+        "secondary_name": "Genshin Impact (Геншинский удар)",
+        "type": "Маньхуа",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "genshin-impact--",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 2529,
+        "name": "Венти",
+        "alt_name": "Барбатос",
+        "sex": "",
+        "classification": "",
+        "affiliation": "Архонт свободы"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/169815/"
+    },
+    {
+      "id": "168066",
+      "rank": "rank_s",
+      "score": 139,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 40,
+      "count_wishes": 141,
+      "count_ready_to_exchange": 6,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8ca625cad517407a.webm",
+        "high": "/media/card-item/cover_5f564cd2b9e04aea.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 2297,
+        "main_name": "Мастер Гу",
+        "secondary_name": "Master of Gu",
+        "type": "Маньхуа",
+        "status": "Заморожен",
+        "translate_status": "Заморожен",
+        "dir": "master-of-gu",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 2437,
+        "name": "Фань Юань",
+        "alt_name": "Гу Юи Фань Юань",
+        "sex": "Мужской",
+        "classification": "Мастер Гу",
+        "affiliation": "Клан Гу Юэ"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/168066/"
+    },
+    {
+      "id": "166466",
+      "rank": "rank_s",
+      "score": 93,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 38,
+      "count_wishes": 110,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_6d22621b46554a63.webm",
+        "high": "/media/card-item/cover_5381d62547234e94.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 144661,
+        "main_name": "Вайолет Эвергарден (Новелла)",
+        "secondary_name": "Violet Evergarden",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "violet-evergarden",
+        "issue_year": 2015
+      },
+      "character": {
+        "id": 30872,
+        "name": "Вайолет Эвергарден",
+        "alt_name": "Violet Evergarden",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/166466/"
+    },
+    {
+      "id": "163544",
+      "rank": "rank_s",
+      "score": 156,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 687,
+      "count_wishes": 87,
+      "count_ready_to_exchange": 79,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_4d59047e4d2a460e.webm",
+        "high": "/media/card-item/cover_d79e31b93e0f4b75.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 71,
+        "main_name": "Восхождение героя Щита",
+        "secondary_name": "The Rising of the Shield Hero",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "tate_no_yuusha_no_nariagari_",
+        "issue_year": 2014
+      },
+      "character": {
+        "id": 715,
+        "name": "Рафталия",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/163544/"
+    },
+    {
+      "id": "163543",
+      "rank": "rank_s",
+      "score": 132,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 40,
+      "count_wishes": 199,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_032fde72ba6c45e1.webm",
+        "high": "/media/card-item/cover_ab104181e3bf4f51.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 20726,
+        "main_name": "Киберпанк 2077",
+        "secondary_name": "Cyberpunk 2077",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "cyberpunk-2077",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 18744,
+        "name": "Люси",
+        "alt_name": "Люси Кусинада",
+        "sex": "Женский",
+        "classification": "Киберпанк",
+        "affiliation": "Команда Мейна спустя некоторое время команда Девида"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/163543/"
+    },
+    {
+      "id": "157314",
+      "rank": "rank_s",
+      "score": 120,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 36,
+      "count_wishes": 164,
+      "count_ready_to_exchange": 3,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8685f3c6961f4dca.webm",
+        "high": "/media/card-item/cover_0234283ad91444f3.webm"
+      },
+      "author": {
+        "id": 1496494,
+        "username": "ЛохОбыкновенный",
+        "is_premium": false,
+        "tagline": "Eternal Watchers"
+      },
+      "title": {
+        "id": 120250,
+        "main_name": "Перегрузка Академии Преисподней!!",
+        "secondary_name": "Underworld Academy Overload!! / Soreyuke!! Makai Gakkou",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "underworld-academy-overload--soreyuke-makai-gakkou",
+        "issue_year": 2023
+      },
+      "character": {
+        "id": 3481,
+        "name": "Марин Хошо",
+        "alt_name": "Houshou Marine / 宝鐘マリン",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/157314/"
+    },
+    {
+      "id": "153945",
+      "rank": "rank_s",
+      "score": 204,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 759,
+      "count_wishes": 122,
+      "count_ready_to_exchange": 61,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_3985d129e8494688.webm",
+        "high": "/media/card-item/cover_534174b132ef4200.webm"
+      },
+      "author": {
+        "id": 562675,
+        "username": "Lisha55555",
+        "is_premium": false,
+        "tagline": "Покоривший небеса"
+      },
+      "title": {
+        "id": 14957,
+        "main_name": "Фрирен, провожающая в последний путь",
+        "secondary_name": "Frieren at the Funeral",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "frieren-at-the-funeral",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 1580,
+        "name": "Фрирен",
+        "alt_name": "フリーレン",
+        "sex": "Женский",
+        "classification": "Маг",
+        "affiliation": "Эльф"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/153945/"
+    },
+    {
+      "id": "153944",
+      "rank": "rank_s",
+      "score": 145,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 64,
+      "count_wishes": 163,
+      "count_ready_to_exchange": 7,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8441df7ffb824e99.webm",
+        "high": "/media/card-item/cover_64bbd60abf70473e.webm"
+      },
+      "author": {
+        "id": 412819,
+        "username": "Fargus666",
+        "is_premium": true,
+        "tagline": "Миллионер"
+      },
+      "title": {
+        "id": 271,
+        "main_name": "Охотник X Охотник",
+        "secondary_name": "Hunter x Hunter",
+        "type": "Манга",
+        "status": "Заморожен",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>hunter_x_hunter",
+        "issue_year": 1998
+      },
+      "character": {
+        "id": 2407,
+        "name": "Гон Фрикс",
+        "alt_name": "ゴン=フリークス / Gon Furīkusu",
+        "sex": "Мужской",
+        "classification": "Усиление",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/153944/"
+    },
+    {
+      "id": "151928",
+      "rank": "rank_s",
+      "score": 217,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 42,
+      "count_wishes": 185,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_af77b9d21d6545cf.webm",
+        "high": "/media/card-item/cover_dcaccb3fb2cf4099.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 153518,
+        "main_name": "Сказания Регрессора о Культивации",
+        "secondary_name": "A Regressor’s Tale of Cultivation",
+        "type": "Манхва",
+        "status": "Заморожен",
+        "translate_status": "Продолжается",
+        "dir": "return-to-the-original-state",
+        "issue_year": 2025
+      },
+      "character": {
+        "id": 27842,
+        "name": "Со Ын Хён",
+        "alt_name": "Seo Eun-hyun/서은현",
+        "sex": "Мужской",
+        "classification": "Продавец мыла (0-й цикл) Врач (1-й цикл) Главный стратег Альянса Вулинь (1-й цикл) Заместитель руководителя Дворца Боевых Искусств (2-й цикл) Лидер Гвиенгак (2-й цикл) Заместитель Командира Теневой Гвардии (4-й цикл) Мастер боевых искусств (5-й цикл)",
+        "affiliation": "Мыльная Компания(Бывший), Альянс Вулинь(бывший), Дворец Боевых Искусств(бывший), Гвиенгак (Бывший), Теневая Гвардия(бывший)"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/151928/"
+    },
+    {
+      "id": "149379",
+      "rank": "rank_s",
+      "score": 207,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 756,
+      "count_wishes": 95,
+      "count_ready_to_exchange": 68,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_ab38fc7173414d81.webm",
+        "high": "/media/card-item/cover_9cbb1f13d61c4da3.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 214,
+        "main_name": "Адский рай",
+        "secondary_name": "Paradition",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "paradition",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 14210,
+        "name": "Юзуриха",
+        "alt_name": "Yuzuriha",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/149379/"
+    },
+    {
+      "id": "149377",
+      "rank": "rank_s",
+      "score": 76,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 34,
+      "count_wishes": 84,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_1a913191161c49c7.webm",
+        "high": "/media/card-item/cover_3e5530a38f034be2.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 371,
+        "main_name": "Очень приятно, Бог",
+        "secondary_name": "Nice to Meet You, Kami-sama",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Не переводится (лицензировано)",
+        "dir": "nice_to_meet_you_kamisama",
+        "issue_year": 2008
+      },
+      "character": {
+        "id": 3021,
+        "name": "Томоэ",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/149377/"
+    },
+    {
+      "id": "146469",
+      "rank": "rank_s",
+      "score": 159,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 736,
+      "count_wishes": 80,
+      "count_ready_to_exchange": 66,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_01045e54a4214495.webm",
+        "high": "/media/card-item/cover_fd3c30021c0843a2.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 220,
+        "main_name": "Доктор Стоун",
+        "secondary_name": "Dr. Stone",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "<29.04.2026>dr_stone_",
+        "issue_year": 2017
+      },
+      "character": {
+        "id": 1124,
+        "name": "Исигами Сэнку",
+        "alt_name": "Ishigami Senku",
+        "sex": "мужской",
+        "classification": "",
+        "affiliation": "Человек"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/146469/"
+    },
+    {
+      "id": "146462",
+      "rank": "rank_s",
+      "score": 158,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 26,
+      "count_wishes": 157,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_dadd818352764b81.webm",
+        "high": "/media/card-item/cover_9bd06555b6e74813.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 607,
+        "main_name": "Красавица-воин Сейлор Мун",
+        "secondary_name": "Pretty Guardian Sailor Moon",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "pretty_guardian_sailor_moon",
+        "issue_year": 1991
+      },
+      "character": {
+        "id": 11536,
+        "name": "Усаги Цукино",
+        "alt_name": "Сейлор Мун, Sailor Moon",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/146462/"
+    },
+    {
+      "id": "143829",
+      "rank": "rank_s",
+      "score": 304,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 725,
+      "count_wishes": 286,
+      "count_ready_to_exchange": 24,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8fa53753ef714139.webm",
+        "high": "/media/card-item/cover_f13ace42b8324e27.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 338,
+        "main_name": "Убийца Акаме!",
+        "secondary_name": "Akame ga KILL!",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "akame_ga_kill",
+        "issue_year": 2010
+      },
+      "character": {
+        "id": 2511,
+        "name": "Эсдес",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/143829/"
+    },
+    {
+      "id": "143825",
+      "rank": "rank_s",
+      "score": 112,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 74,
+      "count_wishes": 203,
+      "count_ready_to_exchange": 9,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_0af6a030afce4ca9.webm",
+        "high": "/media/card-item/cover_9db5125e10c94e33.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 156194,
+        "main_name": "Судьба",
+        "secondary_name": "Fаte",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "fte",
+        "issue_year": 2005
+      },
+      "character": {
+        "id": 11278,
+        "name": "Артурия Пендрагон",
+        "alt_name": "Сэйбер/Saber/Artoria Pendragon",
+        "sex": "Женский",
+        "classification": "Сейбер (Saber) / Героическая Душа (Слуга).",
+        "affiliation": "Законопослушно-добрая (Lawful Good). Это её истинное, непоколебимое мировоззрение."
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/143825/"
+    },
+    {
+      "id": "141000",
+      "rank": "rank_s",
+      "score": 304,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 822,
+      "count_wishes": 161,
+      "count_ready_to_exchange": 66,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_efd556a258a74919.webm",
+        "high": "/media/card-item/cover_d70caafa99824e18.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 17264,
+        "main_name": "Как защитить старшего брата главной героини",
+        "secondary_name": "The way to keep an older brother of the heroine safe",
+        "type": "Манхва",
+        "status": "Заморожен",
+        "translate_status": "Заморожен",
+        "dir": "<29.04.2026>how-to-protect-the-main-heroines-brothers_",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 383,
+        "name": "Роксана Агриче",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/141000/"
+    },
+    {
+      "id": "140999",
+      "rank": "rank_s",
+      "score": 140,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 27,
+      "count_wishes": 118,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8aa40ce82f0b44c6.webm",
+        "high": "/media/card-item/cover_bd24be2d2a37479f.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 19515,
+        "main_name": "Удобно и хорошо, потому что ты злодейка?",
+        "secondary_name": "It's nice and comfortable because you're Villainess?",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "its-nice-and-comfortable-because-youre-villainess",
+        "issue_year": 2022
+      },
+      "character": {
+        "id": 873,
+        "name": "Дебора Сеймур",
+        "alt_name": "Deborah Seymour",
+        "sex": "Женский",
+        "classification": "",
+        "affiliation": "Семье Сеймур"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/140999/"
+    },
+    {
+      "id": "133258",
+      "rank": "rank_s",
+      "score": 181,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 41,
+      "count_wishes": 217,
+      "count_ready_to_exchange": 2,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8ff7ddb79e764a34.webm",
+        "high": "/media/card-item/cover_ad3f322b4c744b6c.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 108528,
+        "main_name": "Синий архив",
+        "secondary_name": "Blue Archive",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "blue-archive",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 17614,
+        "name": "Рио Цукацуки",
+        "alt_name": "",
+        "sex": "Женский",
+        "classification": "Аналитик / Поддержка",
+        "affiliation": "Академия Кивотос, школа «Синий архив»"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/133258/"
+    },
+    {
+      "id": "130791",
+      "rank": "rank_s",
+      "score": 133,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 37,
+      "count_wishes": 128,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_fa3ea4fb549c483c.webm",
+        "high": "/media/card-item/cover_555abd99aa2440e6.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 12186,
+        "main_name": "Злодейка-марионетка",
+        "secondary_name": "Villainess is marionette",
+        "type": "Манхва",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "villainess-is-marionette_",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 2769,
+        "name": "Каена Хилл",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/130791/"
+    },
+    {
+      "id": "130790",
+      "rank": "rank_s",
+      "score": 145,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 64,
+      "count_wishes": 133,
+      "count_ready_to_exchange": 3,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_560c60b08dd747d1.webm",
+        "high": "/media/card-item/cover_9a0d72e2a6054cff.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 13971,
+        "main_name": "Визуальные и сюжетные файлы - артбук \"Берсерк\"",
+        "secondary_name": "Visual & Story File - artbook \"Berserk\"",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "visual--story-file--artbook-berserk",
+        "issue_year": null
+      },
+      "character": {
+        "id": 3404,
+        "name": "Гатс",
+        "alt_name": "Guts",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/130790/"
+    },
+    {
+      "id": "126904",
+      "rank": "rank_s",
+      "score": 520,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 939,
+      "count_wishes": 397,
+      "count_ready_to_exchange": 53,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_0d51d1fd.webm",
+        "high": "/media/card-item/cover_0c0593a5.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 11690,
+        "main_name": "Всеведущий читатель",
+        "secondary_name": "Omniscient Reader",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>omniscient-reader_",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 437,
+        "name": "Ким Док Чжа",
+        "alt_name": "Демонический Король Спасения/ Уродливый Король/ Король без смертей/ Наблюдатель Света и Тьмы/Король Мира без Королей/ 49%/ 51%/ Тот, кто убил Внешнего Бога/ Фальшивый революционер",
+        "sex": "Мужской",
+        "classification": "Кореец, создатель компании: Компания Кима Док Чжи",
+        "affiliation": "Созвездие; Король Демонов ( де-юре ); Человек ( де-факто )"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/126904/"
+    },
+    {
+      "id": "126903",
+      "rank": "rank_s",
+      "score": 239,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 955,
+      "count_wishes": 161,
+      "count_ready_to_exchange": 62,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_a83faae2.webm",
+        "high": "/media/card-item/cover_9b9a183f.webm"
+      },
+      "author": {
+        "id": 1496494,
+        "username": "ЛохОбыкновенный",
+        "is_premium": false,
+        "tagline": "Eternal Watchers"
+      },
+      "title": {
+        "id": 337,
+        "main_name": "Блич",
+        "secondary_name": "Bleach",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "<29.04.2026>bleach_",
+        "issue_year": 2001
+      },
+      "character": {
+        "id": 2589,
+        "name": "Ёруити Сихоин",
+        "alt_name": "Йоруичи Шихоуин",
+        "sex": "Женский",
+        "classification": "Бывший Капитан 2-го отряда/Бывшая глава клана Шихоуин",
+        "affiliation": "Магазинчик Урахары/Готей 13"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/126903/"
+    },
+    {
+      "id": "126759",
+      "rank": "rank_s",
+      "score": 143,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 977,
+      "count_wishes": 39,
+      "count_ready_to_exchange": 132,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_4767f44346544e1a.webm",
+        "high": "/media/card-item/cover_e2b2898bff084fc6.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 109727,
+        "main_name": "Metal Gear Solid 2 Сыны Свободы Манга",
+        "secondary_name": "Metal Gear Solid 2: Sons of Liberty (Manga)",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "metal-gear-solid-2-sons-of-liberty-manga",
+        "issue_year": 2001
+      },
+      "character": {
+        "id": 21441,
+        "name": "Райден",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/126759/"
+    },
+    {
+      "id": "126758",
+      "rank": "rank_s",
+      "score": 174,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 904,
+      "count_wishes": 57,
+      "count_ready_to_exchange": 121,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_edfbb71f45fb49f4.webm",
+        "high": "/media/card-item/cover_1201ef839b484241.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 162,
+        "main_name": "Туалетный мальчик Ханако-кун",
+        "secondary_name": "Toilet-Bound Hanako-kun",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>toiletbound_hanakokun",
+        "issue_year": 2015
+      },
+      "character": {
+        "id": 12739,
+        "name": "Ханако",
+        "alt_name": "Седьмая школьная тайна",
+        "sex": "Мужской",
+        "classification": "",
+        "affiliation": "Человек (ранее) Призрак"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/126758/"
+    },
+    {
+      "id": "126757",
+      "rank": "rank_s",
+      "score": 201,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 960,
+      "count_wishes": 95,
+      "count_ready_to_exchange": 127,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_d8442d7b.webm",
+        "high": "/media/card-item/cover_3f736dfc.webm"
+      },
+      "author": {
+        "id": 562675,
+        "username": "Lisha55555",
+        "is_premium": false,
+        "tagline": "Покоривший небеса"
+      },
+      "title": {
+        "id": 113989,
+        "main_name": "Геншинский удар",
+        "secondary_name": "Genshin Impact (Геншинский удар)",
+        "type": "Маньхуа",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "genshin-impact--",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 14715,
+        "name": "Чжун Ли",
+        "alt_name": "Моракс",
+        "sex": "М",
+        "classification": "",
+        "affiliation": "Архонт контрактов"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/126757/"
+    },
+    {
+      "id": "124192",
+      "rank": "rank_s",
+      "score": 180,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 960,
+      "count_wishes": 74,
+      "count_ready_to_exchange": 132,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_85f6785f.webm",
+        "high": "/media/card-item/cover_dbb96c5c.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 153701,
+        "main_name": "Love and Deepspace",
+        "secondary_name": "Love and Deepspace",
+        "type": "Маньхуа",
+        "status": "Заморожен",
+        "translate_status": "Заморожен",
+        "dir": "love-and-deepspace",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 28535,
+        "name": "Сайлус",
+        "alt_name": "Sylus",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/124192/"
+    },
+    {
+      "id": "124191",
+      "rank": "rank_s",
+      "score": 241,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 944,
+      "count_wishes": 136,
+      "count_ready_to_exchange": 103,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_6340071a.webm",
+        "high": "/media/card-item/cover_68754ffa.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 1728,
+        "main_name": "Магическая битва",
+        "secondary_name": "Sorcery Fight",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "sorcery-fight_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 1335,
+        "name": "Годжо Сатору",
+        "alt_name": "Шестиглазый",
+        "sex": "Мужской",
+        "classification": "Особый ранг, маг",
+        "affiliation": "Принадлежит к семье Gojo  — одной из трёх великих семей в мире магии."
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/124191/"
+    },
+    {
+      "id": "123967",
+      "rank": "rank_s",
+      "score": 240,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 958,
+      "count_wishes": 102,
+      "count_ready_to_exchange": 77,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_b15174c1.webm",
+        "high": "/media/card-item/cover_8fa2f1f4.webm"
+      },
+      "author": {
+        "id": 1496494,
+        "username": "ЛохОбыкновенный",
+        "is_premium": false,
+        "tagline": "Eternal Watchers"
+      },
+      "title": {
+        "id": 10318,
+        "main_name": "Песнь ночных бродяг",
+        "secondary_name": "Song of the Night Walkers",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "song-of-the-night-walkers",
+        "issue_year": 2019
+      },
+      "character": {
+        "id": 1053,
+        "name": "Назуна Нанакуса",
+        "alt_name": "",
+        "sex": "Женский",
+        "classification": "Вампир",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/123967/"
+    },
+    {
+      "id": "120937",
+      "rank": "rank_s",
+      "score": 188,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 991,
+      "count_wishes": 56,
+      "count_ready_to_exchange": 108,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_43a3626f.webm",
+        "high": "/media/card-item/cover_c9920e11.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 299,
+        "main_name": "Ван Пис",
+        "secondary_name": "One Piece",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>one_piece_",
+        "issue_year": 1997
+      },
+      "character": {
+        "id": 9453,
+        "name": "Борсалино",
+        "alt_name": "Кизару",
+        "sex": "Мужской",
+        "classification": "Адмирал Морского Дозора",
+        "affiliation": "Морской Дозор"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/120937/"
+    },
+    {
+      "id": "120916",
+      "rank": "rank_s",
+      "score": 152,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1010,
+      "count_wishes": 75,
+      "count_ready_to_exchange": 98,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_9e0d5086.webm",
+        "high": "/media/card-item/cover_f87226c8.webm"
+      },
+      "author": {
+        "id": 1496494,
+        "username": "ЛохОбыкновенный",
+        "is_premium": false,
+        "tagline": "Eternal Watchers"
+      },
+      "title": {
+        "id": 113989,
+        "main_name": "Геншинский удар",
+        "secondary_name": "Genshin Impact (Геншинский удар)",
+        "type": "Маньхуа",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "genshin-impact--",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 2578,
+        "name": "Сёгун Райдэн",
+        "alt_name": "Raiden Shogun / Эи / Вельзевул",
+        "sex": "Ж",
+        "classification": "",
+        "affiliation": "Архонт вечности"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/120916/"
+    },
+    {
+      "id": "120012",
+      "rank": "rank_s",
+      "score": 92,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 955,
+      "count_wishes": 17,
+      "count_ready_to_exchange": 125,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_3b56902465d14532.webm",
+        "high": "/media/card-item/cover_7457702855804a68.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 1819,
+        "main_name": "Знаток Муси",
+        "secondary_name": "Mushishi",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "mushishi",
+        "issue_year": 2000
+      },
+      "character": {
+        "id": 14722,
+        "name": "Гинко",
+        "alt_name": "Ginko",
+        "sex": "Мужской",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/120012/"
+    },
+    {
+      "id": "120011",
+      "rank": "rank_s",
+      "score": 175,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 970,
+      "count_wishes": 122,
+      "count_ready_to_exchange": 87,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_cc035000.webm",
+        "high": "/media/card-item/cover_0d117072.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 299,
+        "main_name": "Ван Пис",
+        "secondary_name": "One Piece",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>one_piece_",
+        "issue_year": 1997
+      },
+      "character": {
+        "id": 201,
+        "name": "Нико Робин",
+        "alt_name": "Nico Robin, ニコ・ロビン",
+        "sex": "Женский",
+        "classification": "",
+        "affiliation": "Великий флот Соломенной Шляпы (Пираты Соломенной Шляпы)"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/120011/"
+    },
+    {
+      "id": "120010",
+      "rank": "rank_s",
+      "score": 195,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1054,
+      "count_wishes": 100,
+      "count_ready_to_exchange": 79,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_d19f69f1.webm",
+        "high": "/media/card-item/cover_77eca469.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 113125,
+        "main_name": "Тетрадь смерти",
+        "secondary_name": "Death Note (Тетрадь смерти)",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "death-note--",
+        "issue_year": 2003
+      },
+      "character": {
+        "id": 11606,
+        "name": "Аманэ Миса",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/120010/"
+    },
+    {
+      "id": "120009",
+      "rank": "rank_s",
+      "score": 203,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1006,
+      "count_wishes": 64,
+      "count_ready_to_exchange": 102,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_02ab0e1c.webm",
+        "high": "/media/card-item/cover_b8c96d3e.webm"
+      },
+      "author": {
+        "id": 3061194,
+        "username": "plolq",
+        "is_premium": true,
+        "tagline": "Отмеченный Админом"
+      },
+      "title": {
+        "id": 14660,
+        "main_name": "Созданный в бездне - Официальный сборник",
+        "secondary_name": "Made in Abyss Official Anthology",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "made-in-abyss-official-anthology",
+        "issue_year": 2019
+      },
+      "character": {
+        "id": 16945,
+        "name": "Бондрюд",
+        "alt_name": "«Первооткрыватель» / «Лорд Рассвета»",
+        "sex": "Мужской",
+        "classification": "Человек",
+        "affiliation": "Искатели, Белые свистки, Молящиеся руки"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/120009/"
+    },
+    {
+      "id": "116580",
+      "rank": "rank_s",
+      "score": 214,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1143,
+      "count_wishes": 89,
+      "count_ready_to_exchange": 96,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_401b1012.webm",
+        "high": "/media/card-item/cover_18b5a569.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 337,
+        "main_name": "Блич",
+        "secondary_name": "Bleach",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "<29.04.2026>bleach_",
+        "issue_year": 2001
+      },
+      "character": {
+        "id": 10430,
+        "name": "Улькиорра Сифер",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/116580/"
+    },
+    {
+      "id": "116579",
+      "rank": "rank_s",
+      "score": 173,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1054,
+      "count_wishes": 101,
+      "count_ready_to_exchange": 85,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_d92ab5ae.webm",
+        "high": "/media/card-item/cover_d451b36a.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 273,
+        "main_name": "Клинок, рассекающий демонов",
+        "secondary_name": "Blade of Demon Destruction",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "blade_of_demon_destruction_",
+        "issue_year": 2016
+      },
+      "character": {
+        "id": 3126,
+        "name": "Незуко Камадо",
+        "alt_name": "",
+        "sex": "Женский",
+        "classification": "Демон (бывший человек)",
+        "affiliation": "Семья Камадо, союзник охотников на демонов"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/116579/"
+    },
+    {
+      "id": "114745",
+      "rank": "rank_s",
+      "score": 317,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 19,
+      "count_wishes": 497,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_ac27865c.webm",
+        "high": "/media/card-item/cover_2d7f46a0.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 2060,
+        "main_name": "Поднятие уровня в одиночку",
+        "secondary_name": "Solo Leveling",
+        "type": "Манхва",
+        "status": "Закончен",
+        "translate_status": "Не переводится (лицензировано)",
+        "dir": "solo-leveling_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 434,
+        "name": "Сон Джин Ву",
+        "alt_name": "Повелитель Теней",
+        "sex": "Мужской",
+        "classification": "Теневой  монарх",
+        "affiliation": "Ассоциация Охотников Кореи"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/114745/"
+    },
+    {
+      "id": "114744",
+      "rank": "rank_s",
+      "score": 188,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 21,
+      "count_wishes": 324,
+      "count_ready_to_exchange": 1,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_9e1027da.webm",
+        "high": "/media/card-item/cover_e68cdcff.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 18107,
+        "main_name": "Охотник SSS-уровня",
+        "secondary_name": "SSS-level Hunter",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>sss-level-hunter_",
+        "issue_year": 2019
+      },
+      "character": {
+        "id": 189,
+        "name": "Ким Кон Чжа",
+        "alt_name": "«Король Смерти»/\"Спаситель остановившегося мира\"",
+        "sex": "мужской",
+        "classification": "Охотник Д-ранга, кореец",
+        "affiliation": "корея,номинальный член гильдий: ｢Черный Дракон｣, ｢Объединение Торговцев｣, ｢Пантеон｣, ｢Врата Небесного Озера｣, ｢Группа Самоохраны｣"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/114744/"
+    },
+    {
+      "id": "114743",
+      "rank": "rank_s",
+      "score": 104,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 20,
+      "count_wishes": 229,
+      "count_ready_to_exchange": 0,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_2f4dba0e.webm",
+        "high": "/media/card-item/cover_522d34d3.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 314,
+        "main_name": "Наруто",
+        "secondary_name": "Naruto",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "<29.04.2026>naruto_",
+        "issue_year": 1999
+      },
+      "character": {
+        "id": 10544,
+        "name": "Итачи Учиха",
+        "alt_name": "",
+        "sex": "Мужской",
+        "classification": "Ниндзя",
+        "affiliation": "Клан учиха"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/114743/"
+    },
+    {
+      "id": "112196",
+      "rank": "rank_s",
+      "score": 145,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1058,
+      "count_wishes": 57,
+      "count_ready_to_exchange": 133,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_65f820cb.webm",
+        "high": "/media/card-item/cover_9fca6d22.webm"
+      },
+      "author": {
+        "id": 702030,
+        "username": "Heyki",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 459,
+        "main_name": "Невероятные Приключения ДжоДжо Часть 3: Крестоносцы звёздной пыли",
+        "secondary_name": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "<29.04.2026>jojos_bizarre_adventure_part_3_stardust_crusaders",
+        "issue_year": 1989
+      },
+      "character": {
+        "id": 2428,
+        "name": "Джотаро Куджо",
+        "alt_name": "Jotaro Kujo",
+        "sex": "Мужской",
+        "classification": "Стенд-юзер",
+        "affiliation": "Человек"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/112196/"
+    },
+    {
+      "id": "112195",
+      "rank": "rank_s",
+      "score": 343,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1145,
+      "count_wishes": 223,
+      "count_ready_to_exchange": 67,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_2f17822e.webm",
+        "high": "/media/card-item/cover_578c3c00.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 1786,
+        "main_name": "Человек-бензопила",
+        "secondary_name": "Chainsaw Man",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "chainsaw-man",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 2520,
+        "name": "Макима",
+        "alt_name": "Миссис Макима",
+        "sex": "Женский",
+        "classification": "Демон",
+        "affiliation": "Охотники на демонов из службы общественной безопасности, Четыре всадника"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/112195/"
+    },
+    {
+      "id": "105771",
+      "rank": "rank_s",
+      "score": 201,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1126,
+      "count_wishes": 108,
+      "count_ready_to_exchange": 90,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_6d68d502.webm",
+        "high": "/media/card-item/cover_f0ee1c71.webm"
+      },
+      "author": {
+        "id": 1496494,
+        "username": "ЛохОбыкновенный",
+        "is_premium": false,
+        "tagline": "Eternal Watchers"
+      },
+      "title": {
+        "id": 1375,
+        "main_name": "Свидание с Духом",
+        "secondary_name": "Date a Live",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "date-a-live",
+        "issue_year": 2012
+      },
+      "character": {
+        "id": 12839,
+        "name": "Куруми Токисаки",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/105771/"
+    },
+    {
+      "id": "105770",
+      "rank": "rank_s",
+      "score": 286,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1189,
+      "count_wishes": 182,
+      "count_ready_to_exchange": 79,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8469154b.webm",
+        "high": "/media/card-item/cover_9ed0bd16.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 153494,
+        "main_name": "Zenless Zone Zero",
+        "secondary_name": "Zenless Zone Zero",
+        "type": "Маньхуа",
+        "status": "Заморожен",
+        "translate_status": "Заморожен",
+        "dir": "zenless-zone-zero",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 27423,
+        "name": "Хосими Мияби",
+        "alt_name": "Hoshimi Miyabi",
+        "sex": "Женский",
+        "classification": "Охотница каверн",
+        "affiliation": "Секция 6"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/105770/"
+    },
+    {
+      "id": "96446",
+      "rank": "rank_s",
+      "score": 282,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1288,
+      "count_wishes": 172,
+      "count_ready_to_exchange": 98,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_efe3ebdf.webm",
+        "high": "/media/card-item/cover_c9c02dee.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 2459,
+        "main_name": "Монолог фармацевта",
+        "secondary_name": "The Pharmacist's Soliloquies",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "the-pharmacists-soliloquies",
+        "issue_year": 2017
+      },
+      "character": {
+        "id": 508,
+        "name": "Маомао",
+        "alt_name": "Травница",
+        "sex": "Женишь",
+        "classification": "Травниця",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/96446/"
+    },
+    {
+      "id": "93619",
+      "rank": "rank_s",
+      "score": 185,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1318,
+      "count_wishes": 77,
+      "count_ready_to_exchange": 147,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_ce79fde8.webm",
+        "high": "/media/card-item/cover_e59c33b9.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 106211,
+        "main_name": "Honkai Star Rail: Ёнкома",
+        "secondary_name": "Honkai Star Rail: Enkoma",
+        "type": "Маньхуа",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "honkai-star-rail-enkoma-4koma",
+        "issue_year": 2023
+      },
+      "character": {
+        "id": 16421,
+        "name": "Воскресенье",
+        "alt_name": "Sunday",
+        "sex": "Мужской",
+        "classification": "Галовианец",
+        "affiliation": "Звёздный экспресс (Пенакония)"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/93619/"
+    },
+    {
+      "id": "93528",
+      "rank": "rank_s",
+      "score": 178,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1270,
+      "count_wishes": 84,
+      "count_ready_to_exchange": 121,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_4ee5d330.webm",
+        "high": "/media/card-item/cover_938b8316.webm"
+      },
+      "author": {
+        "id": 719961,
+        "username": "Hurri",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 143145,
+        "main_name": "Грозовые Волны (сборник комиксов)",
+        "secondary_name": "Wuthering Waves",
+        "type": "Западный комикс",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "wuthering-waves",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 20839,
+        "name": "Хранительница Берегов",
+        "alt_name": "The Shorekeeper",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/93528/"
+    },
+    {
+      "id": "91667",
+      "rank": "rank_s",
+      "score": 256,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1358,
+      "count_wishes": 179,
+      "count_ready_to_exchange": 96,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_41179b51.webm",
+        "high": "/media/card-item/cover_bf0c08f2.webm"
+      },
+      "author": {
+        "id": 1496494,
+        "username": "ЛохОбыкновенный",
+        "is_premium": false,
+        "tagline": "Eternal Watchers"
+      },
+      "title": {
+        "id": 19720,
+        "main_name": "Nier Automata: Высадка команды YoRHa в Пёрл-Харбор",
+        "secondary_name": "Nier Automata: YoRHa Pearl Harbor Descent Mission Record.",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "nier-automata-yorha-pearl-harbor-descent-mission-record",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 2536,
+        "name": "2B",
+        "alt_name": "YoRHa No.2 Type B",
+        "sex": "Женский",
+        "classification": "Андроид YoRHa",
+        "affiliation": "YoRHa"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/91667/"
+    },
+    {
+      "id": "88552",
+      "rank": "rank_s",
+      "score": 256,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1345,
+      "count_wishes": 167,
+      "count_ready_to_exchange": 84,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_d9b7bddf.webm",
+        "high": "/media/card-item/cover_1432918e.webm"
+      },
+      "author": {
+        "id": 1496494,
+        "username": "ЛохОбыкновенный",
+        "is_premium": false,
+        "tagline": "Eternal Watchers"
+      },
+      "title": {
+        "id": 106211,
+        "main_name": "Honkai Star Rail: Ёнкома",
+        "secondary_name": "Honkai Star Rail: Enkoma",
+        "type": "Маньхуа",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "honkai-star-rail-enkoma-4koma",
+        "issue_year": 2023
+      },
+      "character": {
+        "id": 15355,
+        "name": "Кафка",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/88552/"
+    },
+    {
+      "id": "80357",
+      "rank": "rank_s",
+      "score": 346,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1399,
+      "count_wishes": 279,
+      "count_ready_to_exchange": 72,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_014db327.webm",
+        "high": "/media/card-item/cover_e99e154c.webm"
+      },
+      "author": {
+        "id": 412819,
+        "username": "Fargus666",
+        "is_premium": true,
+        "tagline": "Миллионер"
+      },
+      "title": {
+        "id": 327,
+        "main_name": "Повелитель",
+        "secondary_name": "Overlord",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "overlord_",
+        "issue_year": 2014
+      },
+      "character": {
+        "id": 2238,
+        "name": "Альбедо",
+        "alt_name": "",
+        "sex": "Женский",
+        "classification": "Гетероморф,Демон,Суккуб",
+        "affiliation": "Глава Стражей Великой Подземной Гробницы Назарикナザリック地下大墳墓守護者統括, Премьер-Министр Колдовского Королевства"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/80357/"
+    },
+    {
+      "id": "73546",
+      "rank": "rank_s",
+      "score": 308,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1374,
+      "count_wishes": 163,
+      "count_ready_to_exchange": 91,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_5237ef46.webm",
+        "high": "/media/card-item/cover_404f7150.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 3659,
+        "main_name": "Восхождение в тени",
+        "secondary_name": "The Eminence in Shadow",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "the-eminence-in-shadow_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 3002,
+        "name": "Сид Кагэно",
+        "alt_name": "Cid Kagenou / Минору Кагэно / Shadow / Тень / Мундейн Манн / Джон Смит/Фониус Персон",
+        "sex": "Мужской",
+        "classification": "Тень",
+        "affiliation": "Сад теней"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/73546/"
+    },
+    {
+      "id": "66242",
+      "rank": "rank_s",
+      "score": 234,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1477,
+      "count_wishes": 98,
+      "count_ready_to_exchange": 118,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_1cd5f228.webm",
+        "high": "/media/card-item/cover_dfacb6d3.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 453,
+        "main_name": "Реинкарнация безработного ~История о приключениях в другом мире~",
+        "secondary_name": "Mushoku Tensei: If I Get to a Parallel Universe I'll Bring",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "mushoku_tensei_if_i_get_to_a_parallel_universe_ill_bring",
+        "issue_year": 2014
+      },
+      "character": {
+        "id": 1808,
+        "name": "Сильфиетта",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/66242/"
+    },
+    {
+      "id": "66241",
+      "rank": "rank_s",
+      "score": 317,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1532,
+      "count_wishes": 179,
+      "count_ready_to_exchange": 94,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_b8366e1e.webm",
+        "high": "/media/card-item/cover_fc1f3d59.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 11195,
+        "main_name": "Старшая школа DxD",
+        "secondary_name": "High School DxD",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "high-school-dxd",
+        "issue_year": 2010
+      },
+      "character": {
+        "id": 12990,
+        "name": "Риас Гремори",
+        "alt_name": "",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/66241/"
+    },
+    {
+      "id": "66240",
+      "rank": "rank_s",
+      "score": 160,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1424,
+      "count_wishes": 41,
+      "count_ready_to_exchange": 175,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_2bd423b0.webm",
+        "high": "/media/card-item/cover_bdb535db.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 7289,
+        "main_name": "Ледяной парень и классная девушка-коллега",
+        "secondary_name": "Ice Guy and the Cool Female Colleague",
+        "type": "Манга",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "ice-guy-and-the-cool-female-colleague_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 23812,
+        "name": "Фуюцуки",
+        "alt_name": "Fuyutsuki Mio",
+        "sex": "Женский",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/66240/"
+    },
+    {
+      "id": "65512",
+      "rank": "rank_s",
+      "score": 636,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1588,
+      "count_wishes": 617,
+      "count_ready_to_exchange": 80,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_8abae253.webm",
+        "high": "/media/card-item/cover_bda72f2d.webm"
+      },
+      "author": {
+        "id": 3038180,
+        "username": "kwknm",
+        "is_premium": false,
+        "tagline": "Покоритель багов"
+      },
+      "title": {
+        "id": 1728,
+        "main_name": "Магическая битва",
+        "secondary_name": "Sorcery Fight",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "sorcery-fight_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 1335,
+        "name": "Годжо Сатору",
+        "alt_name": "Шестиглазый",
+        "sex": "Мужской",
+        "classification": "Особый ранг, маг",
+        "affiliation": "Принадлежит к семье Gojo  — одной из трёх великих семей в мире магии."
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/65512/"
+    },
+    {
+      "id": "62651",
+      "rank": "rank_s",
+      "score": 208,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1598,
+      "count_wishes": 54,
+      "count_ready_to_exchange": 144,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_bb120329.webm",
+        "high": "/media/card-item/cover_14d0f67f.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 51693,
+        "main_name": "Ведьмак: Ронин",
+        "secondary_name": "The Witcher: Ronin",
+        "type": "Западный комикс",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "the-witcher-ronin",
+        "issue_year": 2021
+      },
+      "character": {
+        "id": 16704,
+        "name": "Геральт",
+        "alt_name": "Белый Волк",
+        "sex": "Мужской",
+        "classification": "Ведьмак-ронин",
+        "affiliation": "Независимый-ронин"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/62651/"
+    },
+    {
+      "id": "60378",
+      "rank": "rank_s",
+      "score": 216,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1592,
+      "count_wishes": 83,
+      "count_ready_to_exchange": 159,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_f6cde9fa.webm",
+        "high": "/media/card-item/cover_8c898afd.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 69450,
+        "main_name": "Дебютируй или умри",
+        "secondary_name": "If I Fail to Debut, I’ll Get a Killer Disease",
+        "type": "Манхва",
+        "status": "Лицензировано",
+        "translate_status": "Продолжается",
+        "dir": "if-i-fail-to-debut-ill-get-a-killer-disease_",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 22554,
+        "name": "Рю Гону",
+        "alt_name": "Ryu Gunwoo",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/60378/"
+    },
+    {
+      "id": "60376",
+      "rank": "rank_s",
+      "score": 291,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1616,
+      "count_wishes": 133,
+      "count_ready_to_exchange": 154,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_9a82245a.webm",
+        "high": "/media/card-item/cover_bf4bd24b.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 143510,
+        "main_name": "Благословление небожителей",
+        "secondary_name": "gthefrjfaw",
+        "type": "Маньхуа",
+        "status": "Продолжается",
+        "translate_status": "Не указано",
+        "dir": "gthefrjfaw",
+        "issue_year": 2022
+      },
+      "character": {
+        "id": 22602,
+        "name": "Хуа Чэн",
+        "alt_name": "Hua Cheng/花城/Саньлан",
+        "sex": "Мужской",
+        "classification": "Непревзойденный князь демонов",
+        "affiliation": "Призрачный Город"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/60376/"
+    },
+    {
+      "id": "60374",
+      "rank": "rank_s",
+      "score": 347,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1646,
+      "count_wishes": 234,
+      "count_ready_to_exchange": 92,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_1f19e7f8.webm",
+        "high": "/media/card-item/cover_66ec95e9.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 11690,
+        "main_name": "Всеведущий читатель",
+        "secondary_name": "Omniscient Reader",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>omniscient-reader_",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 507,
+        "name": "Ю Джун Хек",
+        "alt_name": "Верховный Король",
+        "sex": "Мужской",
+        "classification": "Регрессор, Прогеймер, Трансцендент.",
+        "affiliation": "Кореец, Компания Ким Док Джи"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/60374/"
+    },
+    {
+      "id": "56841",
+      "rank": "rank_s",
+      "score": 184,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1995,
+      "count_wishes": 47,
+      "count_ready_to_exchange": 217,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_88d18398.webm",
+        "high": "/media/card-item/cover_b1851db6.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 106211,
+        "main_name": "Honkai Star Rail: Ёнкома",
+        "secondary_name": "Honkai Star Rail: Enkoma",
+        "type": "Маньхуа",
+        "status": "Продолжается",
+        "translate_status": "Нет переводчика",
+        "dir": "honkai-star-rail-enkoma-4koma",
+        "issue_year": 2023
+      },
+      "character": {
+        "id": 15371,
+        "name": "Светлячок",
+        "alt_name": "Сэм, Firefly, Sam",
+        "sex": "",
+        "classification": "",
+        "affiliation": ""
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/56841/"
+    },
+    {
+      "id": "54793",
+      "rank": "rank_s",
+      "score": 402,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1708,
+      "count_wishes": 263,
+      "count_ready_to_exchange": 88,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_d8decbd3.webm",
+        "high": "/media/card-item/cover_e45e314d.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 11690,
+        "main_name": "Всеведущий читатель",
+        "secondary_name": "Omniscient Reader",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "<29.04.2026>omniscient-reader_",
+        "issue_year": 2020
+      },
+      "character": {
+        "id": 437,
+        "name": "Ким Док Чжа",
+        "alt_name": "Демонический Король Спасения/ Уродливый Король/ Король без смертей/ Наблюдатель Света и Тьмы/Король Мира без Королей/ 49%/ 51%/ Тот, кто убил Внешнего Бога/ Фальшивый революционер",
+        "sex": "Мужской",
+        "classification": "Кореец, создатель компании: Компания Кима Док Чжи",
+        "affiliation": "Созвездие; Король Демонов ( де-юре ); Человек ( де-факто )"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/54793/"
+    },
+    {
+      "id": "52739",
+      "rank": "rank_s",
+      "score": 203,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1765,
+      "count_wishes": 84,
+      "count_ready_to_exchange": 158,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_6510e4fa.webm",
+        "high": "/media/card-item/cover_a1092e31.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 113989,
+        "main_name": "Геншинский удар",
+        "secondary_name": "Genshin Impact (Геншинский удар)",
+        "type": "Маньхуа",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "genshin-impact--",
+        "issue_year": 2024
+      },
+      "character": {
+        "id": 2678,
+        "name": "Яэ Мико",
+        "alt_name": "",
+        "sex": "Женский",
+        "classification": "Катализатор",
+        "affiliation": "Великий храм Наруками, Гранд Наруками Сёгунад"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/52739/"
+    },
+    {
+      "id": "50978",
+      "rank": "rank_s",
+      "score": 212,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1679,
+      "count_wishes": 62,
+      "count_ready_to_exchange": 183,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_a0342980.webm",
+        "high": "/media/card-item/cover_ce9743ad.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 126,
+        "main_name": "86 — Восемьдесят шесть",
+        "secondary_name": "86 - Eighty six -",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "86__eighty_six_",
+        "issue_year": 2018
+      },
+      "character": {
+        "id": 624,
+        "name": "Шиней Ноузен",
+        "alt_name": "Шин Ноддзен/Могильщик/Жнец/Шин/Balleygr",
+        "sex": "М",
+        "classification": "Пилот меха (M1A4 Juggernaut; Reginleif)",
+        "affiliation": "Империа Гиат"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/50978/"
+    },
+    {
+      "id": "50977",
+      "rank": "rank_s",
+      "score": 177,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1576,
+      "count_wishes": 44,
+      "count_ready_to_exchange": 185,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_aa59e392.webm",
+        "high": "/media/card-item/cover_610ef638.webm"
+      },
+      "author": {
+        "id": 3039778,
+        "username": "notpain",
+        "is_premium": false,
+        "tagline": null
+      },
+      "title": {
+        "id": 84572,
+        "main_name": "Убийца Педро",
+        "secondary_name": "Killer Pedro",
+        "type": "Манхва",
+        "status": "Продолжается",
+        "translate_status": "Продолжается",
+        "dir": "killer-badro_",
+        "issue_year": 2023
+      },
+      "character": {
+        "id": 2369,
+        "name": "Педро",
+        "alt_name": "Ким Сун Гу",
+        "sex": "Мужской",
+        "classification": "Апостол",
+        "affiliation": "Приют Славы"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/50977/"
+    },
+    {
+      "id": "9996",
+      "rank": "rank_s",
+      "score": 297,
+      "has_audio": false,
+      "is_upgradable": false,
+      "count_owners": 1861,
+      "count_wishes": 142,
+      "count_ready_to_exchange": 165,
+      "is_favorite": false,
+      "rated": null,
+      "cover": {
+        "mid": "/media/card-item/cover_41a516a0.gif",
+        "high": "/media/card-item/cover_9d131934.gif"
+      },
+      "author": {
+        "id": 1671484,
+        "username": "muzeek0",
+        "is_premium": false,
+        "tagline": "Любопытная варвара"
+      },
+      "title": {
+        "id": 238,
+        "main_name": "Токийский гуль",
+        "secondary_name": "Tokyo Ghoul",
+        "type": "Манга",
+        "status": "Закончен",
+        "translate_status": "Закончен",
+        "dir": "tokyo_ghoul",
+        "issue_year": 2011
+      },
+      "character": {
+        "id": 262,
+        "name": "Канеки Кен",
+        "alt_name": "Глазная Повязка",
+        "sex": "мужской",
+        "classification": "Одноглазый Гуль, Студент, Официант, Следователь по Гулям, Лектор Академии CCG, Основатель и Лидер Формирования Гулей «Коза», Посредник между TSG и Объединённым Фронтом",
+        "affiliation": "полу-гуль"
+      },
+      "api_url": "https://xn--80aaig9ahr.xn--c1avg/api/inventory/cards/9996/"
+    }
+  ]
+}
